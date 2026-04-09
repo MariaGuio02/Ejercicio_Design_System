@@ -1,0 +1,311 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Overpass", sans-serif;
+}
+
+#menu-ham{
+    display: none;
+}
+
+#menu{
+    width: 100%;
+    padding: 1em 2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    position: absolute;
+}
+
+#menu h3{
+    font-size: 1.5em;
+}
+
+#menu ul{
+    width: 80%; 
+    display: flex; 
+    justify-content: left; 
+    gap: 2em;
+}
+
+#menu li{
+    list-style: none;
+}
+
+#icono{
+    margin-left: 1em;
+    display: none;
+}
+
+#icono img{
+    width: 25px;
+}
+
+.btn{
+    border: none;
+    background: transparent;
+    color: white;
+    padding-right: 1em;
+}
+
+.btn-blanco1{
+    border: none;
+    background-color: white;
+    color: #ff5f6d;
+    border-radius: 20px;
+    padding: 1em 1.5em;
+}
+
+.btn-blanco2{
+    border: none;
+    background-color: white;
+    color: #ff5f6d;
+    border-radius: 20px;
+    padding: 1em 1.5em;
+}
+
+.div-menu{
+    display: flex;
+    gap: 1em;
+}
+
+#banner{
+    width: 100%;
+    height: 500px;
+    background-color: #FF6865;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    color: white;
+    text-align: center;
+}
+
+#banner h1{
+    font-size: 2.5em;
+}
+
+#banner div{
+    display: flex;
+    gap: 1em;
+    margin-top: 1em;
+}
+
+.button{
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    border-radius: 25px;
+    padding: 1em 1.5em;
+}
+
+.subtitulos{
+    margin-bottom: 0.5em;
+    color: #264054;
+}
+
+.textos{
+    margin-bottom: 2em;
+    line-height: 1.6;
+    color: #264054;
+}
+
+.titulo{
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 2em;
+    color: #264054;
+}
+
+#sc1{
+    padding: 5em 3em;
+}
+
+.contenedor-sc1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3em;
+}
+
+.contenedor-sc1 div{
+    width: 50%;
+}
+
+.contenedor-sc1 img{
+    width: 40%;
+}
+
+#sc2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #393B58;
+    color: white;
+    padding: 4em 3em;
+    gap: 2em;
+}
+
+#sc2 div{
+    width: 50%;
+}
+
+#sc2 img{
+    width: 40%;
+}
+
+#sc3{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5em 3em;
+    gap: 2em;
+}
+
+#sc3 div{
+    width: 50%;
+}
+
+#sc3 img{
+    width: 40%;
+}
+
+footer{
+    background: #24252d;
+    color: white;
+    padding: 5em 3em;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+footer div{
+    display: flex;
+    flex-direction: column;
+    gap: 0.6em;
+}
+
+footer p{
+    font-weight: bold;
+    margin-bottom: 1em;
+    font-size: 0.9em;
+}
+
+footer a{
+    text-decoration: none;
+    color: #c8c8cb;
+    font-size: 0.8em;
+}
+
+@media screen and (max-width: 600px){
+
+    #icono{
+        display: block;
+    }
+
+    #menu ul{
+        display: none;
+        flex-direction: column;
+    }
+
+    .div-menu{
+        display: none;
+    }
+
+    #menu-ham:checked ~ .menu-lista {
+        display: flex;
+        flex-direction: column;
+        align-items: center;      
+        position: absolute;
+        left: 18%;
+        top: 50px;
+        width: 65%;
+        height: 500%;
+        padding: 1.5em;
+        background-color: white;
+    }
+
+    #menu-ham:checked ~ .div-menu {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        left: 18%;
+        top: 200px;
+        width: 65%;
+        margin-top: 1.5em;
+        padding-bottom: 2em;
+        border-top: 1px solid #FF6865;
+    }
+
+    #menu-ham:checked + #icono::after{
+        position: absolute;
+        padding-top: 2em;
+        content: "X";
+        color: #24252d;
+    }
+
+    #menu li {
+        color: #264054;
+        font-weight: 400;
+    }
+
+    .btn {
+        padding-top: 1.5em;
+        color: #ff5f6d;
+        font-weight: 550;
+        font-size: 18px;
+        padding-left: 0.9em;
+    }
+
+    .btn-blanco1{
+        color: #ff5f6d;
+        font-weight: 550;
+        font-size: 18px;
+        padding-left: 1.5em;
+    }
+
+    #banner{
+        height: auto;
+        padding: 6em 2em 3em;
+    }
+
+    #banner h1{
+        font-size: 1.8em;
+    }
+
+    .contenedor-sc1,
+    #sc2,
+    #sc3{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contenedor-sc1 div,
+    #sc2 div,
+    #sc3 div{
+        width: 100%;
+    }
+
+    .contenedor-sc1 img,
+    #sc2 img,
+    #sc3 img{
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto 2em;
+        order: -1;
+    }
+
+    footer{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2em;
+    }
+}
